@@ -40,6 +40,7 @@
 - [Skyscanner](https://www.skyscanner.com/) - A flight search engine for finding the best travel deals.
 - [Airbnb](https://www.airbnb.com/) - Book unique stays and find monthly rentals for long-term travel.
 - [Booking.com](https://www.booking.com/) - A popular platform for booking hotels and accommodations.
+- [getgiffgaff UK SIM Tools](https://getgiffgaff.com/en/tools/) - Seven free, zero-login browser utilities for digital nomads managing a UK SIM abroad, including a keep-number .ics calendar reminder, eSIM compatibility checker, roaming cost calculator, UK postcode validator, and disconnection risk diagnostic.
 
 ## Accommodation
 
