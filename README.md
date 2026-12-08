@@ -57,6 +57,7 @@
 - [N26](https://n26.com/) - A mobile bank offering free international transactions and fee-free withdrawals.
 - [Curve](https://www.curve.com/) - A smart card that combines all your bank cards into one, simplifying travel spending.
 - [XE Currency Converter](https://www.xe.com/currencyconverter/) - A currency conversion app for checking exchange rates in real-time.
+- [IMBA Wallet](https://imbawallet.com/) - Multi-chain crypto wallet offering instant virtual Visa/Mastercard cards (Apple Pay & Google Pay, 3-D Secure) and 150+ country travel eSIMs.
 
 ## Insurance
 
