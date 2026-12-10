@@ -41,6 +41,7 @@
 - [Airbnb](https://www.airbnb.com/) - Book unique stays and find monthly rentals for long-term travel.
 - [Booking.com](https://www.booking.com/) - A popular platform for booking hotels and accommodations.
 - [The Nomad Creator](https://thenomadcreator.com/) - City guides with visa stay days, rent, internet, hospitals and schools, each fact linked to its official source and check date.
+- [NomadSwipe](https://nomadswipe.com/) - An Android trip planner where you swipe through real places in a city and every save is pinned on a map for a day-by-day plan.
 
 ## Accommodation
 
