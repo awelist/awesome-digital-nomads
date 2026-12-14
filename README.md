@@ -86,6 +86,7 @@
 
 - [The Remote Work Hub](https://www.remoteworkhub.com/) - A resource for finding remote jobs and learning about remote work best practices.
 - [Nomadic Matt's Travel Blog](https://www.nomadicmatt.com/) - Tips and advice for budget travel and digital nomadism.
+- [NomadicWade](https://www.nomadicwade.com/) - A blog of honest musings by a middle-aged solo digital nomad, from about a decade on the road and 50+ countries.
 - [Digital Nomad Academy](https://digitalnomadacademy.com/) - Courses and resources for those looking to start a digital nomad lifestyle.
 - [Chris the Freelancer YouTube Channel](https://www.youtube.com/c/ChrisTheFreelancer) - Videos and guides on digital nomad destinations and tips.
 - [Skillshare](https://www.skillshare.com/) - Online classes on remote work skills, freelancing, and productivity.
