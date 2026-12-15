@@ -41,6 +41,7 @@
 - [Airbnb](https://www.airbnb.com/) - Book unique stays and find monthly rentals for long-term travel.
 - [Booking.com](https://www.booking.com/) - A popular platform for booking hotels and accommodations.
 - [The Nomad Creator](https://thenomadcreator.com/) - City guides with visa stay days, rent, internet, hospitals and schools, each fact linked to its official source and check date.
+- [Border Index](https://borderindex.com/) - Ad-free visa rule matrix (444 rules across 12 passports and 37 destinations) with official source URLs, check dates and verbatim government quotes, a free Schengen 90/180 calculator, and a CC BY 4.0 open dataset (CSV/JSONL).
 
 ## Accommodation
 
