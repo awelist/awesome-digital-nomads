@@ -41,6 +41,7 @@
 - [Airbnb](https://www.airbnb.com/) - Book unique stays and find monthly rentals for long-term travel.
 - [Booking.com](https://www.booking.com/) - A popular platform for booking hotels and accommodations.
 - [The Nomad Creator](https://thenomadcreator.com/) - City guides with visa stay days, rent, internet, hospitals and schools, each fact linked to its official source and check date.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Multilingual (15-locale) healthcare navigation directory, 16 WHO Asia-Pacific health calculators, and open CC-BY-4.0 SKILL.md agent skills (including SEA Multilingual Health Navigator) for expats and travelers in Vietnam and Southeast Asia.
 
 ## Accommodation
 
