@@ -41,6 +41,7 @@
 - [Airbnb](https://www.airbnb.com/) - Book unique stays and find monthly rentals for long-term travel.
 - [Booking.com](https://www.booking.com/) - A popular platform for booking hotels and accommodations.
 - [The Nomad Creator](https://thenomadcreator.com/) - City guides with visa stay days, rent, internet, hospitals and schools, each fact linked to its official source and check date.
+- [Travel Data Calculator](https://100sim.app/esim-data-calculator/) - Estimates how many GB of mobile data a trip needs from days and daily habits, and shows the price per GB in each country.
 
 ## Accommodation
 
