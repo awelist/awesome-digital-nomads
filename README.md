@@ -56,6 +56,7 @@
 - [Nomad Stays](https://www.nomadstays.com/) — A platform offering accommodations designed for digital nomads with fast Wi-Fi and community support.
 - [Hacker Paradise](https://www.hackerparadise.org/) — A traveling co-working community that provides housing and workspace for digital nomads.
 - [CatCasa Room or Studio?](https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/) – Calculator for comparing room and studio rental costs over multi-month stays, with European asking-rent data and recurring expense inputs.
+- [NomadRent](https://nomadrent.kayaxstudio.com/) – Rental-search agent for furnished monthly accommodation that contacts property owners through WhatsApp, negotiates within a renter's budget, and prepares rental shortlists across international destinations.
 
 ## Finance and Banking
 
