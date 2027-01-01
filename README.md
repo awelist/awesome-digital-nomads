@@ -29,6 +29,7 @@
 - [Digital Nomad Guide](https://digitalnomadsnetwork.org/) — A comprehensive guide for beginners, covering visas, gear, and remote work tips.
 - [The Remote Nomad](https://theremotenomad.com/) — Tips, resources, and inspiration for transitioning to a digital nomad lifestyle.
 - [Work from Anywhere](https://www.workfrom.co/) — A resource for finding places with good Wi-Fi to work from, including cafes and co-working spaces.
+- [Digital Nomads Blog](https://www.digitalnomads.blog/) — Guides, resources, and practical notes for location-independent workers.
 
 ## Work and Productivity
 
